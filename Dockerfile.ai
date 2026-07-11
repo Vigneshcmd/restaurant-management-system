@@ -1,0 +1,31 @@
+# AI-Powered Kitchen & Analytics SaaS — FastAPI AI Service Dockerfile
+# Location: /Dockerfile.ai
+
+FROM python:3.10-slim
+
+WORKDIR /app
+
+# System installations to optimize compilation of XGBoost/pandas
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy dependency requirements manifest
+COPY ai_service/requirements.txt .
+
+# Install ML binaries
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy Python codebase
+COPY ai_service/ ./ai_service/
+
+# Expose internal microservice communication port
+EXPOSE 5000
+
+ENV PYTHONUNBUFFERED=1
+
+# Execute model training fit parameters on sandbox start
+RUN python -m ai_service.training
+
+# Start FastAPI production ASGI server mapped on 5000
+CMD ["uvicorn", "ai_service.main:app", "--host", "0.0.0.0", "--port", "5000"]

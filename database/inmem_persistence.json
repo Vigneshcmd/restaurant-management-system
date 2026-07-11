@@ -1,0 +1,6586 @@
+{
+  "restaurants": [
+    {
+      "id": "rest-1782918111901",
+      "name": "glens",
+      "logo": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&auto=format&fit=crop&q=60",
+      "address": "#3 5th mainroad 7th cross",
+      "email": "vickyser2315@gmail.com",
+      "phone": "+917349440315",
+      "type": "Fine Dining",
+      "ownerName": "vicky",
+      "subscriptionStatus": "Active",
+      "isActive": true,
+      "createdAt": "2026-07-01T15:01:51.901Z"
+    },
+    {
+      "id": "rest-1",
+      "name": "Restaurant Management Central",
+      "logo": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&auto=format&fit=crop&q=60",
+      "address": "SaaS Enterprise Headquarters",
+      "email": "flagship@restaurantmanagement.com",
+      "phone": "+1 (555) 019-9000",
+      "type": "Fine Dining",
+      "ownerName": "Admin",
+      "subscriptionStatus": "Active",
+      "isActive": true,
+      "createdAt": "2026-07-01T15:15:20.565Z"
+    },
+    {
+      "id": "rest-1782924272520",
+      "name": "vigsandvas",
+      "logo": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&auto=format&fit=crop&q=60",
+      "address": "#3 5th mainroad 7th cross",
+      "email": "123@gmail.com",
+      "phone": "+917349440315",
+      "type": "Fine Dining",
+      "ownerName": "aisiri",
+      "subscriptionStatus": "Active",
+      "isActive": true,
+      "createdAt": "2026-07-01T16:44:32.520Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-1782918112030",
+      "username": "vicky",
+      "email": "vickyser2315@gmail.com",
+      "role": "Admin",
+      "isActive": true,
+      "avatarUrl": "https://api.dicebear.com/7.x/adventurer/svg?seed=vicky",
+      "passwordHash": "$2b$10$VgCxBfXba6mFmHe5Fog3x.Y2J4plmo7gmQzldlR6C/XrOsfiMorfe",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "u-1",
+      "username": "admin",
+      "email": "admin@grillbake.com",
+      "role": "Admin",
+      "isActive": true,
+      "avatarUrl": "https://api.dicebear.com/7.x/adventurer/svg?seed=admin",
+      "passwordHash": "$2b$10$BAOC75Wqgp40KBM/VAR5cOFy8wNzQTAUGqLjmrnDNa70Xc0murquK",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "u-1782922623063",
+      "username": "ravi",
+      "email": "ravi@gmail.com",
+      "role": "Chef",
+      "isActive": true,
+      "avatarUrl": "https://api.dicebear.com/7.x/adventurer/svg?seed=ravi",
+      "passwordHash": "$2b$10$YFRmPszQIzaruLAh8NQqMubbkm5/XvVYs5O4eAR3pUsZY7I7ofN7q",
+      "restaurantId": "rest-1",
+      "permissions": [
+        "kitchen_board",
+        "warehouse_stock",
+        "ai_performance",
+        "ai_forecast",
+        "menu_curator",
+        "food_waste_roi"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Signature Specials",
+      "description": "Chef's custom creations baked and flame grilled fresh daily.",
+      "icon": "Flame",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "cat-2",
+      "name": "Premium Sips",
+      "description": "Signature mocktails, refreshers and fresh brewed elixirs.",
+      "icon": "CupSoda",
+      "restaurantId": "rest-1"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "item-1",
+      "name": "Classic Sourdough Pizza",
+      "description": "Baked in a wood-fired oven with aged cheese",
+      "price": 450,
+      "categoryId": "cat-1",
+      "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=500&auto=format&fit=crop&q=60",
+      "isAvailable": false,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "item-2",
+      "name": "Gourmet Angus Burger",
+      "description": "Premium aged beef patty with cheddar cheese",
+      "price": 350,
+      "categoryId": "cat-1",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=500&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "item-3",
+      "name": "Sizzling Paneer Tikka",
+      "description": "Spicy grilled paneer cubes with peppers",
+      "price": 299,
+      "categoryId": "cat-1",
+      "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "item-4",
+      "name": "Chilled Saffron Tonic Refresher",
+      "description": "Double brewed cold coffee extract, cardamoms, organic saffron syrup on sparkling tonic.",
+      "price": 189,
+      "categoryId": "cat-2",
+      "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=500&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "restaurantId": "rest-1"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "ing-1",
+      "name": "Aged Prime Smoked Cuts",
+      "unit": "KG",
+      "currentStock": 43.6,
+      "minimumThreshold": 8,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ing-2",
+      "name": "Artisanal Rigatoni Pasta",
+      "unit": "KG",
+      "currentStock": 20,
+      "minimumThreshold": 5,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ing-3",
+      "name": "Saffron Flower Strands",
+      "unit": "Gram",
+      "currentStock": 72,
+      "minimumThreshold": 30,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ing-4",
+      "name": "Aromatic Basmati Rice",
+      "unit": "KG",
+      "currentStock": 150,
+      "minimumThreshold": 15,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ing-5",
+      "name": "Paneer Cubes",
+      "unit": "KG",
+      "currentStock": 16.75,
+      "minimumThreshold": 5,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ing-1782990524828",
+      "name": "basmati rice",
+      "unit": "KG",
+      "currentStock": 8,
+      "minimumThreshold": 8,
+      "restaurantId": "rest-1"
+    }
+  ],
+  "itemIngredients": [
+    {
+      "menuItemId": "item-2",
+      "ingredientId": "ing-1",
+      "quantityNeeded": 0.2
+    },
+    {
+      "menuItemId": "item-3",
+      "ingredientId": "ing-5",
+      "quantityNeeded": 0.25
+    },
+    {
+      "menuItemId": "item-4",
+      "ingredientId": "ing-3",
+      "quantityNeeded": 1.5
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-qr-5jw4qa",
+      "tableNumber": "03",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-no0786",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-5qsxal",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-q9t1cv",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 838,
+      "taxGst": 41.9,
+      "total": 879.9,
+      "timestamp": "2026-07-02T12:26:59.873Z",
+      "customerName": "vicky",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-mqxrpy",
+      "tableNumber": "03",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-ajfbf9",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 6,
+          "notes": ""
+        }
+      ],
+      "subtotal": 2700,
+      "taxGst": 135,
+      "total": 2835,
+      "timestamp": "2026-07-02T12:05:31.434Z",
+      "customerName": "vicky",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-b07lxf",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-d16qqd",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-irzchy",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-teul5n",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-hx6xxi",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1288,
+      "taxGst": 64.4,
+      "total": 1352.4,
+      "timestamp": "2026-07-02T11:40:57.243Z",
+      "customerName": "vicky",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-xz6cl3",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sim-wgsnk",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:13:52.915Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-zprn8y",
+      "tableNumber": "05",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sim-atmdp",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-pgnxg",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-01T19:13:42.914Z",
+      "customerName": "QR Guest Table 05",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-zzaoys",
+      "tableNumber": "13",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sim-cr2i9",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:13:32.913Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-jwzacb",
+      "tableNumber": "04",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-sim-7kl18",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:13:22.912Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-3cmhgr",
+      "tableNumber": "01",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-sim-oq0i3",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:13:12.912Z",
+      "customerName": "QR Guest Table 01",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-4q71r3",
+      "tableNumber": "11",
+      "status": "Ready",
+      "items": [
+        {
+          "id": "oi-sim-bm2gn",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:13:02.911Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-fvytg4",
+      "tableNumber": "05",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-yl0um",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:12:52.911Z",
+      "customerName": "QR Guest Table 05",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-w0l1e5",
+      "tableNumber": "14",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-pryrp",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:12:42.910Z",
+      "customerName": "QR Guest Table 14",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-v9wwi5",
+      "tableNumber": "09",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-lrav5",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-slqsm",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 539,
+      "taxGst": 26.96,
+      "total": 565.96,
+      "timestamp": "2026-07-01T19:12:32.909Z",
+      "customerName": "QR Guest Table 09",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-3n3mqb",
+      "tableNumber": "06",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-777e8",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:12:22.909Z",
+      "customerName": "QR Guest Table 06",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-6ey6gr",
+      "tableNumber": "01",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-hlq2x",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:12:12.908Z",
+      "customerName": "QR Guest Table 01",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-87csht",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-kxce1",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:12:02.906Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-uoxszi",
+      "tableNumber": "01",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-ixwgd",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:11:52.906Z",
+      "customerName": "QR Guest Table 01",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-y3ucty",
+      "tableNumber": "03",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-vo4by",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:11:42.904Z",
+      "customerName": "QR Guest Table 03",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-wh7lq3",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-vffh2",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:11:32.903Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-uegbn2",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-c62u2",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:11:22.903Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-bd3gkn",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-j5s4a",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-engk9",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T19:11:12.902Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-873t75",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-unegz",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-nlv75",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:11:02.902Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-7by06c",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-b5h2h",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:10:52.900Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-2devgq",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-rs9ur",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-p99tv",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 749,
+      "taxGst": 37.46,
+      "total": 786.46,
+      "timestamp": "2026-07-01T19:10:42.900Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-6jsyxk",
+      "tableNumber": "05",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-c9167",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:10:32.899Z",
+      "customerName": "QR Guest Table 05",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-8jd4pj",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-0lzwg",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-trhir",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-01T19:10:22.898Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-sikptg",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-6xf51",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-wg3p5",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:10:12.897Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-7dl7i2",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-w33m4",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:10:02.897Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-4f2wey",
+      "tableNumber": "15",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-ds87c",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-lki4b",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T19:09:52.896Z",
+      "customerName": "QR Guest Table 15",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-uarioy",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-pvgwb",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:09:42.895Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-8c77p0",
+      "tableNumber": "04",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-yv1jc",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:09:32.894Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-giocqp",
+      "tableNumber": "04",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-5npac",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:09:22.892Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-wnt2t7",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-iip9d",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-wn1jd",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T19:09:12.892Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-35y57y",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-a791t",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:09:02.891Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-gm8ibv",
+      "tableNumber": "12",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-nm2ve",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-xhxnq",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T19:08:52.890Z",
+      "customerName": "QR Guest Table 12",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-v783tm",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-twvos",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:08:42.889Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-iplapd",
+      "tableNumber": "05",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-pz1yv",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:08:32.888Z",
+      "customerName": "QR Guest Table 05",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-26c0v8",
+      "tableNumber": "10",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-hotir",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:08:22.887Z",
+      "customerName": "QR Guest Table 10",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-ibra1u",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-aiyal",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-dn9o5",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 749,
+      "taxGst": 37.46,
+      "total": 786.46,
+      "timestamp": "2026-07-01T19:08:12.886Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-siu3vy",
+      "tableNumber": "12",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-szrcg",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:08:02.885Z",
+      "customerName": "QR Guest Table 12",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-a5tt1b",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-21s0f",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-zw4gk",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 539,
+      "taxGst": 26.96,
+      "total": 565.96,
+      "timestamp": "2026-07-01T19:07:52.883Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-g1sn46",
+      "tableNumber": "04",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-cbaxl",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:07:42.882Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-94m3ot",
+      "tableNumber": "10",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-efxk2",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:07:32.881Z",
+      "customerName": "QR Guest Table 10",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-wnmmgy",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-vk2qb",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:07:22.880Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-11g32p",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-l29i0",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-fm4re",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-01T19:07:12.879Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-i3ur10",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-0793x",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:07:02.878Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-x6hkw5",
+      "tableNumber": "14",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-f7jjl",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:06:52.878Z",
+      "customerName": "QR Guest Table 14",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-of87p2",
+      "tableNumber": "14",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-wn3os",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-rkkf0",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-07-01T19:06:42.876Z",
+      "customerName": "QR Guest Table 14",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-84fyf0",
+      "tableNumber": "09",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-xjeya",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-2x2xd",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 749,
+      "taxGst": 37.46,
+      "total": 786.46,
+      "timestamp": "2026-07-01T19:06:32.875Z",
+      "customerName": "QR Guest Table 09",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-h3wxn4",
+      "tableNumber": "04",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-zai0t",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:06:22.874Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-8pfqwn",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-22d3r",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-y0s24",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-07-01T19:06:12.874Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-fsx4ws",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-xmzgf",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:06:02.873Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-zv08k5",
+      "tableNumber": "06",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-qxylm",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-vw6mm",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:05:52.872Z",
+      "customerName": "QR Guest Table 06",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-cgdhn3",
+      "tableNumber": "05",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-zwetu",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-88koy",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 539,
+      "taxGst": 26.96,
+      "total": 565.96,
+      "timestamp": "2026-07-01T19:05:42.871Z",
+      "customerName": "QR Guest Table 05",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-jxiuaj",
+      "tableNumber": "14",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-8arhu",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:05:32.871Z",
+      "customerName": "QR Guest Table 14",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-27ztdy",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-j9jxt",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:05:22.870Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-8xq40y",
+      "tableNumber": "09",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-gkvv4",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:05:12.869Z",
+      "customerName": "QR Guest Table 09",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-wcs8qq",
+      "tableNumber": "09",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-to2qe",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:05:02.868Z",
+      "customerName": "QR Guest Table 09",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-g2dijd",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-zsz3q",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:04:52.867Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-mh2m3y",
+      "tableNumber": "04",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-cxebz",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-yy4yi",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:04:42.866Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-d4c0cz",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-l09pb",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-60nh5",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 539,
+      "taxGst": 26.96,
+      "total": 565.96,
+      "timestamp": "2026-07-01T19:04:32.865Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-3dpe82",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-b9r3r",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:04:22.864Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-mwvhc1",
+      "tableNumber": "07",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-ziwkx",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-8f128",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-07-01T19:04:12.863Z",
+      "customerName": "QR Guest Table 07",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-8lvb76",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-m1rkf",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:04:02.863Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-cxbc1v",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-ippx8",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-z6tr2",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:03:52.863Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-m3risb",
+      "tableNumber": "12",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-3cjsh",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:03:42.862Z",
+      "customerName": "QR Guest Table 12",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-j8cdsp",
+      "tableNumber": "03",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-9iew7",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:03:32.861Z",
+      "customerName": "QR Guest Table 03",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-xhsnq6",
+      "tableNumber": "06",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-fsaut",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-caua9",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 749,
+      "taxGst": 37.46,
+      "total": 786.46,
+      "timestamp": "2026-07-01T19:03:22.860Z",
+      "customerName": "QR Guest Table 06",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-7sy0oz",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-05c4i",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-r24lp",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-01T19:03:12.859Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-fzif9q",
+      "tableNumber": "13",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-i1z8m",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:03:02.859Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-qjq1pz",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-hgzh6",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-8rb32",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 749,
+      "taxGst": 37.46,
+      "total": 786.46,
+      "timestamp": "2026-07-01T19:02:52.858Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-ltk9ql",
+      "tableNumber": "01",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-tqh79",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:02:42.857Z",
+      "customerName": "QR Guest Table 01",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-d9i3yf",
+      "tableNumber": "11",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-1kn7m",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:02:32.857Z",
+      "customerName": "QR Guest Table 11",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-7h05k3",
+      "tableNumber": "12",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-ahrmi",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:02:22.856Z",
+      "customerName": "QR Guest Table 12",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-xfgw02",
+      "tableNumber": "07",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-t1imp",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:02:12.855Z",
+      "customerName": "QR Guest Table 07",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-0mdyn1",
+      "tableNumber": "12",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-bzwye",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:02:02.854Z",
+      "customerName": "QR Guest Table 12",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-7cipt9",
+      "tableNumber": "07",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-z26j6",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-k6ikm",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-01T19:01:52.854Z",
+      "customerName": "QR Guest Table 07",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-tywbm0",
+      "tableNumber": "08",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-l0yzd",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:01:42.854Z",
+      "customerName": "QR Guest Table 08",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-ga43de",
+      "tableNumber": "03",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-9s931",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-glsgz",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:01:32.853Z",
+      "customerName": "QR Guest Table 03",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-tgxbia",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-f7erb",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T19:01:22.852Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-sw2jy6",
+      "tableNumber": "04",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-lumxr",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-rhn79",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T19:01:12.851Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-nnwtu0",
+      "tableNumber": "07",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-jxyfv",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:01:02.850Z",
+      "customerName": "QR Guest Table 07",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-xbcsdq",
+      "tableNumber": "05",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-335u9",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-w8o7k",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-01T19:00:52.849Z",
+      "customerName": "QR Guest Table 05",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-e65ttn",
+      "tableNumber": "01",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-abhg7",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-xn3ii",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-07-01T19:00:42.848Z",
+      "customerName": "QR Guest Table 01",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-ue4l3w",
+      "tableNumber": "14",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-y4jni",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:00:32.848Z",
+      "customerName": "QR Guest Table 14",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-e3l4kp",
+      "tableNumber": "02",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-exr2f",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 299,
+      "taxGst": 14.96,
+      "total": 313.96,
+      "timestamp": "2026-07-01T19:00:22.848Z",
+      "customerName": "QR Guest Table 02",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-6lrdv7",
+      "tableNumber": "13",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sim-c3ew2",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:00:12.846Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-k2s55f",
+      "tableNumber": "14",
+      "status": "Placed",
+      "items": [
+        {
+          "id": "oi-sim-ulg61",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T19:00:02.845Z",
+      "customerName": "QR Guest Table 14",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-mhde2d",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sim-l9b3o",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-p7xyv",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T18:59:52.844Z",
+      "customerName": "QR Guest Table 12",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-420ere",
+      "tableNumber": "13",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-sim-ew9hy",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T18:59:42.844Z",
+      "customerName": "QR Guest Table 13",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-we8mmp",
+      "tableNumber": "04",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-sim-a7div",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-d9fa0",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-07-01T18:57:52.269Z",
+      "customerName": "QR Guest Table 04",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-cpq17w",
+      "tableNumber": "15",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-sim-djvni",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-01T18:57:42.269Z",
+      "customerName": "QR Guest Table 15",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-3vcya1",
+      "tableNumber": "15",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-sim-z5n8q",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-7m2x2",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-07-01T18:57:32.267Z",
+      "customerName": "QR Guest Table 15",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-qr-18wo19",
+      "tableNumber": "07",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sim-q0bji",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        },
+        {
+          "id": "oi-sim-lhx68",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "QR Code Instant Checkout Call"
+        }
+      ],
+      "subtotal": 539,
+      "taxGst": 26.96,
+      "total": 565.96,
+      "timestamp": "2026-07-01T18:57:22.266Z",
+      "customerName": "QR Guest Table 07",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1001",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-oh9zty",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-1bkfe2",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1250,
+      "taxGst": 62.5,
+      "total": 1312.5,
+      "timestamp": "2026-07-01T20:40:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1003",
+      "tableNumber": "03",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-53niyw",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-uwsoq0",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T17:50:20.685Z",
+      "customerName": "Aarav",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1004",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-ct0cto",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-5337he",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 828,
+      "taxGst": 41.4,
+      "total": 869.4,
+      "timestamp": "2026-07-01T14:02:20.685Z",
+      "customerName": "Vihaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1002",
+      "tableNumber": "03",
+      "status": "Served",
+      "items": [
+        {
+          "id": "oi-xnqhy3",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 350,
+      "taxGst": 17.5,
+      "total": 367.5,
+      "timestamp": "2026-07-01T13:49:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1009",
+      "tableNumber": "03",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-honozm",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-s3k8rt",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1078,
+      "taxGst": 53.9,
+      "total": 1131.9,
+      "timestamp": "2026-06-30T20:19:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1007",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-ci17yl",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-tm9lx9",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-itc7vb",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 989,
+      "taxGst": 49.46,
+      "total": 1038.46,
+      "timestamp": "2026-06-30T20:19:20.685Z",
+      "customerName": "Meera",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1005",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-k7j26l",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-siflhy",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1048,
+      "taxGst": 52.4,
+      "total": 1100.4,
+      "timestamp": "2026-06-30T20:00:20.685Z",
+      "customerName": "Aarav",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1008",
+      "tableNumber": "11",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-mj4ma8",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-8f9wf0",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 999,
+      "taxGst": 49.96,
+      "total": 1048.96,
+      "timestamp": "2026-06-30T19:29:20.685Z",
+      "customerName": "Aarav",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1006",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-6iieli",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-fj969q",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-k1tqrc",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1449,
+      "taxGst": 72.46,
+      "total": 1521.46,
+      "timestamp": "2026-06-30T12:29:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1013",
+      "tableNumber": "03",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-r1polx",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-ui4g0d",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        }
+      ],
+      "subtotal": 1078,
+      "taxGst": 53.9,
+      "total": 1131.9,
+      "timestamp": "2026-06-29T16:43:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1012",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-vgcwib",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-z2vmel",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-06-29T16:01:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1011",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-hy58sz",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-js81cr",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1199,
+      "taxGst": 59.96,
+      "total": 1258.96,
+      "timestamp": "2026-06-29T15:04:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1010",
+      "tableNumber": "11",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-ekx0bq",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-khoryx",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-qumqrx",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1377,
+      "taxGst": 68.86,
+      "total": 1445.86,
+      "timestamp": "2026-06-29T14:57:20.685Z",
+      "customerName": "Kabir",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1014",
+      "tableNumber": "11",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-qci0wg",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-q72fjd",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1600,
+      "taxGst": 80,
+      "total": 1680,
+      "timestamp": "2026-06-29T12:02:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1019",
+      "tableNumber": "02",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-sn20x8",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-ulrl0s",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        }
+      ],
+      "subtotal": 1048,
+      "taxGst": 52.4,
+      "total": 1100.4,
+      "timestamp": "2026-06-28T18:00:20.685Z",
+      "customerName": "Ishaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1018",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-wic9g0",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-3kun5u",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 728,
+      "taxGst": 36.4,
+      "total": 764.4,
+      "timestamp": "2026-06-28T17:19:20.685Z",
+      "customerName": "Vihaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1015",
+      "tableNumber": "01",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-aqcerk",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-06-28T16:45:20.685Z",
+      "customerName": "Meera",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1017",
+      "tableNumber": "05",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-pwhgrl",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-s7ck26",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1600,
+      "taxGst": 80,
+      "total": 1680,
+      "timestamp": "2026-06-28T16:09:20.685Z",
+      "customerName": "Kabir",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1016",
+      "tableNumber": "14",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-1peo1w",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 598,
+      "taxGst": 29.9,
+      "total": 627.9,
+      "timestamp": "2026-06-28T12:21:20.685Z",
+      "customerName": "Meera",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1020",
+      "tableNumber": "02",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-n9h6tb",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-vkpu3d",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-06-27T18:24:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1021",
+      "tableNumber": "11",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-wvphnc",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-wg0kxf",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-z15ldb",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1528,
+      "taxGst": 76.4,
+      "total": 1604.4,
+      "timestamp": "2026-06-27T18:01:20.685Z",
+      "customerName": "Kabir",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1024",
+      "tableNumber": "01",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-dskuty",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-06-27T17:52:20.685Z",
+      "customerName": "Ishaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1022",
+      "tableNumber": "01",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-icguwl",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-06-27T15:10:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1023",
+      "tableNumber": "02",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-x6dcfl",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-itqu2r",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-05htra",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1027,
+      "taxGst": 51.36,
+      "total": 1078.36,
+      "timestamp": "2026-06-27T15:04:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1025",
+      "tableNumber": "02",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-9cbq37",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 598,
+      "taxGst": 29.9,
+      "total": 627.9,
+      "timestamp": "2026-06-26T18:33:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1028",
+      "tableNumber": "14",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-mudift",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-aexvh2",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 828,
+      "taxGst": 41.4,
+      "total": 869.4,
+      "timestamp": "2026-06-26T16:32:20.685Z",
+      "customerName": "Ishaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1026",
+      "tableNumber": "11",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-hol65a",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-hkvwke",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 976,
+      "taxGst": 48.8,
+      "total": 1024.8,
+      "timestamp": "2026-06-26T13:32:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1027",
+      "tableNumber": "02",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-8chof5",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        }
+      ],
+      "subtotal": 900,
+      "taxGst": 45,
+      "total": 945,
+      "timestamp": "2026-06-26T12:30:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1029",
+      "tableNumber": "02",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-ma7gyn",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-hn2hz9",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-1fpryu",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        }
+      ],
+      "subtotal": 1027,
+      "taxGst": 51.36,
+      "total": 1078.36,
+      "timestamp": "2026-06-26T12:19:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1030",
+      "tableNumber": "01",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-m86czt",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 1,
+          "notes": ""
+        },
+        {
+          "id": "oi-feiysk",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 948,
+      "taxGst": 47.4,
+      "total": 995.4,
+      "timestamp": "2026-06-25T20:40:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1032",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-9tzb4c",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-06-25T19:06:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1034",
+      "tableNumber": "14",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-crfkol",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-ipaobp",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-06-25T18:03:20.685Z",
+      "customerName": "Ishaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1033",
+      "tableNumber": "14",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-k76371",
+          "menuItemId": "item-2",
+          "name": "Gourmet Angus Burger",
+          "price": 350,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-zm31j9",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1600,
+      "taxGst": 80,
+      "total": 1680,
+      "timestamp": "2026-06-25T15:18:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1031",
+      "tableNumber": "01",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-chnngd",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 900,
+      "taxGst": 45,
+      "total": 945,
+      "timestamp": "2026-06-25T12:18:20.685Z",
+      "customerName": "Ananya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1037",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-hvzhkt",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-06-24T19:54:20.685Z",
+      "customerName": "Diya",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1035",
+      "tableNumber": "11",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-cc418g",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-5siwbh",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1278,
+      "taxGst": 63.9,
+      "total": 1341.9,
+      "timestamp": "2026-06-24T19:01:20.685Z",
+      "customerName": "Vihaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1036",
+      "tableNumber": "12",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-u9v6x1",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-7sth43",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 677,
+      "taxGst": 33.86,
+      "total": 710.86,
+      "timestamp": "2026-06-24T18:54:20.685Z",
+      "customerName": "Kabir",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1038",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-6h0sn5",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-6etk7n",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1048,
+      "taxGst": 52.4,
+      "total": 1100.4,
+      "timestamp": "2026-06-24T17:50:20.685Z",
+      "customerName": "Aarav",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1039",
+      "tableNumber": "05",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-6okd70",
+          "menuItemId": "item-1",
+          "name": "Classic Sourdough Pizza",
+          "price": 450,
+          "quantity": 2,
+          "notes": ""
+        },
+        {
+          "id": "oi-5avmu1",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 2,
+          "notes": ""
+        }
+      ],
+      "subtotal": 1498,
+      "taxGst": 74.9,
+      "total": 1572.9,
+      "timestamp": "2026-06-24T12:23:20.685Z",
+      "customerName": "Ishaan",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "ord-1040",
+      "tableNumber": "04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "oi-jy9hzr",
+          "menuItemId": "item-3",
+          "name": "Sizzling Paneer Tikka",
+          "price": 299,
+          "quantity": 1,
+          "notes": "Extra spicy"
+        },
+        {
+          "id": "oi-jleyfa",
+          "menuItemId": "item-4",
+          "name": "Chilled Saffron Tonic Refresher",
+          "price": 189,
+          "quantity": 1,
+          "notes": ""
+        }
+      ],
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-06-23T19:14:20.684Z",
+      "customerName": "Kabir",
+      "restaurantId": "rest-1"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1782995253611",
+      "orderId": "ord-qr-5jw4qa",
+      "tableNumber": "03",
+      "method": "UPI",
+      "subtotal": 838,
+      "taxGst": 41.9,
+      "total": 879.9,
+      "timestamp": "2026-07-02T12:27:33.611Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782993961287",
+      "orderId": "ord-qr-mqxrpy",
+      "tableNumber": "03",
+      "method": "Card",
+      "subtotal": 2700,
+      "taxGst": 135,
+      "total": 2835,
+      "timestamp": "2026-07-02T12:06:01.287Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782992534206",
+      "orderId": "ord-qr-zzaoys",
+      "tableNumber": "13",
+      "method": "Card",
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-07-02T11:42:14.206Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782992512013",
+      "orderId": "ord-qr-b07lxf",
+      "tableNumber": "04",
+      "method": "Cash",
+      "subtotal": 1288,
+      "taxGst": 64.4,
+      "total": 1352.4,
+      "timestamp": "2026-07-02T11:41:52.013Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782989864821",
+      "orderId": "ord-qr-zprn8y",
+      "tableNumber": "05",
+      "method": "Card",
+      "subtotal": 800,
+      "taxGst": 40,
+      "total": 840,
+      "timestamp": "2026-07-02T10:57:44.821Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782989834320",
+      "orderId": "ord-qr-xz6cl3",
+      "tableNumber": "04",
+      "method": "Cash",
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-02T10:57:14.320Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782932429238",
+      "orderId": "ord-qr-6lrdv7",
+      "tableNumber": "13",
+      "method": "Card",
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-07-01T19:00:29.238Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782932421394",
+      "orderId": "ord-qr-18wo19",
+      "tableNumber": "07",
+      "method": "Card",
+      "subtotal": 539,
+      "taxGst": 26.96,
+      "total": 565.96,
+      "timestamp": "2026-07-01T19:00:21.394Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782932415728",
+      "orderId": "ord-1001",
+      "tableNumber": "12",
+      "method": "UPI",
+      "subtotal": 1250,
+      "taxGst": 62.5,
+      "total": 1312.5,
+      "timestamp": "2026-07-01T19:00:15.728Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-1782932409231",
+      "orderId": "ord-qr-mhde2d",
+      "tableNumber": "12",
+      "method": "UPI",
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T19:00:09.231Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2040",
+      "orderId": "ord-1040",
+      "tableNumber": "04",
+      "method": "Card",
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-06-23T19:14:20.684Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2039",
+      "orderId": "ord-1039",
+      "tableNumber": "05",
+      "method": "UPI",
+      "subtotal": 1498,
+      "taxGst": 74.9,
+      "total": 1572.9,
+      "timestamp": "2026-06-24T12:23:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2038",
+      "orderId": "ord-1038",
+      "tableNumber": "04",
+      "method": "Cash",
+      "subtotal": 1048,
+      "taxGst": 52.4,
+      "total": 1100.4,
+      "timestamp": "2026-06-24T17:50:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2037",
+      "orderId": "ord-1037",
+      "tableNumber": "04",
+      "method": "Cash",
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-06-24T19:54:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2036",
+      "orderId": "ord-1036",
+      "tableNumber": "12",
+      "method": "UPI",
+      "subtotal": 677,
+      "taxGst": 33.86,
+      "total": 710.86,
+      "timestamp": "2026-06-24T18:54:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2035",
+      "orderId": "ord-1035",
+      "tableNumber": "11",
+      "method": "Card",
+      "subtotal": 1278,
+      "taxGst": 63.9,
+      "total": 1341.9,
+      "timestamp": "2026-06-24T19:01:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2034",
+      "orderId": "ord-1034",
+      "tableNumber": "14",
+      "method": "Card",
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-06-25T18:03:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2033",
+      "orderId": "ord-1033",
+      "tableNumber": "14",
+      "method": "UPI",
+      "subtotal": 1600,
+      "taxGst": 80,
+      "total": 1680,
+      "timestamp": "2026-06-25T15:18:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2032",
+      "orderId": "ord-1032",
+      "tableNumber": "04",
+      "method": "Card",
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-06-25T19:06:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2031",
+      "orderId": "ord-1031",
+      "tableNumber": "01",
+      "method": "UPI",
+      "subtotal": 900,
+      "taxGst": 45,
+      "total": 945,
+      "timestamp": "2026-06-25T12:18:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2030",
+      "orderId": "ord-1030",
+      "tableNumber": "01",
+      "method": "UPI",
+      "subtotal": 948,
+      "taxGst": 47.4,
+      "total": 995.4,
+      "timestamp": "2026-06-25T20:40:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2029",
+      "orderId": "ord-1029",
+      "tableNumber": "02",
+      "method": "Cash",
+      "subtotal": 1027,
+      "taxGst": 51.36,
+      "total": 1078.36,
+      "timestamp": "2026-06-26T12:19:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2028",
+      "orderId": "ord-1028",
+      "tableNumber": "14",
+      "method": "UPI",
+      "subtotal": 828,
+      "taxGst": 41.4,
+      "total": 869.4,
+      "timestamp": "2026-06-26T16:32:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2027",
+      "orderId": "ord-1027",
+      "tableNumber": "02",
+      "method": "UPI",
+      "subtotal": 900,
+      "taxGst": 45,
+      "total": 945,
+      "timestamp": "2026-06-26T12:30:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2026",
+      "orderId": "ord-1026",
+      "tableNumber": "11",
+      "method": "Card",
+      "subtotal": 976,
+      "taxGst": 48.8,
+      "total": 1024.8,
+      "timestamp": "2026-06-26T13:32:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2025",
+      "orderId": "ord-1025",
+      "tableNumber": "02",
+      "method": "Card",
+      "subtotal": 598,
+      "taxGst": 29.9,
+      "total": 627.9,
+      "timestamp": "2026-06-26T18:33:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2024",
+      "orderId": "ord-1024",
+      "tableNumber": "01",
+      "method": "Cash",
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-06-27T17:52:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2023",
+      "orderId": "ord-1023",
+      "tableNumber": "02",
+      "method": "Cash",
+      "subtotal": 1027,
+      "taxGst": 51.36,
+      "total": 1078.36,
+      "timestamp": "2026-06-27T15:04:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2022",
+      "orderId": "ord-1022",
+      "tableNumber": "01",
+      "method": "Cash",
+      "subtotal": 189,
+      "taxGst": 9.46,
+      "total": 198.46,
+      "timestamp": "2026-06-27T15:10:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2021",
+      "orderId": "ord-1021",
+      "tableNumber": "11",
+      "method": "UPI",
+      "subtotal": 1528,
+      "taxGst": 76.4,
+      "total": 1604.4,
+      "timestamp": "2026-06-27T18:01:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2020",
+      "orderId": "ord-1020",
+      "tableNumber": "02",
+      "method": "Cash",
+      "subtotal": 639,
+      "taxGst": 31.96,
+      "total": 670.96,
+      "timestamp": "2026-06-27T18:24:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2019",
+      "orderId": "ord-1019",
+      "tableNumber": "02",
+      "method": "Card",
+      "subtotal": 1048,
+      "taxGst": 52.4,
+      "total": 1100.4,
+      "timestamp": "2026-06-28T18:00:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2018",
+      "orderId": "ord-1018",
+      "tableNumber": "04",
+      "method": "Cash",
+      "subtotal": 728,
+      "taxGst": 36.4,
+      "total": 764.4,
+      "timestamp": "2026-06-28T17:19:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2017",
+      "orderId": "ord-1017",
+      "tableNumber": "05",
+      "method": "Cash",
+      "subtotal": 1600,
+      "taxGst": 80,
+      "total": 1680,
+      "timestamp": "2026-06-28T16:09:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2016",
+      "orderId": "ord-1016",
+      "tableNumber": "14",
+      "method": "Card",
+      "subtotal": 598,
+      "taxGst": 29.9,
+      "total": 627.9,
+      "timestamp": "2026-06-28T12:21:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2015",
+      "orderId": "ord-1015",
+      "tableNumber": "01",
+      "method": "Cash",
+      "subtotal": 450,
+      "taxGst": 22.5,
+      "total": 472.5,
+      "timestamp": "2026-06-28T16:45:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2014",
+      "orderId": "ord-1014",
+      "tableNumber": "11",
+      "method": "UPI",
+      "subtotal": 1600,
+      "taxGst": 80,
+      "total": 1680,
+      "timestamp": "2026-06-29T12:02:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2013",
+      "orderId": "ord-1013",
+      "tableNumber": "03",
+      "method": "Cash",
+      "subtotal": 1078,
+      "taxGst": 53.9,
+      "total": 1131.9,
+      "timestamp": "2026-06-29T16:43:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2012",
+      "orderId": "ord-1012",
+      "tableNumber": "12",
+      "method": "UPI",
+      "subtotal": 488,
+      "taxGst": 24.4,
+      "total": 512.4,
+      "timestamp": "2026-06-29T16:01:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2011",
+      "orderId": "ord-1011",
+      "tableNumber": "04",
+      "method": "Cash",
+      "subtotal": 1199,
+      "taxGst": 59.96,
+      "total": 1258.96,
+      "timestamp": "2026-06-29T15:04:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2010",
+      "orderId": "ord-1010",
+      "tableNumber": "11",
+      "method": "Cash",
+      "subtotal": 1377,
+      "taxGst": 68.86,
+      "total": 1445.86,
+      "timestamp": "2026-06-29T14:57:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2009",
+      "orderId": "ord-1009",
+      "tableNumber": "03",
+      "method": "UPI",
+      "subtotal": 1078,
+      "taxGst": 53.9,
+      "total": 1131.9,
+      "timestamp": "2026-06-30T20:19:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2008",
+      "orderId": "ord-1008",
+      "tableNumber": "11",
+      "method": "Card",
+      "subtotal": 999,
+      "taxGst": 49.96,
+      "total": 1048.96,
+      "timestamp": "2026-06-30T19:29:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2007",
+      "orderId": "ord-1007",
+      "tableNumber": "12",
+      "method": "Cash",
+      "subtotal": 989,
+      "taxGst": 49.46,
+      "total": 1038.46,
+      "timestamp": "2026-06-30T20:19:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2006",
+      "orderId": "ord-1006",
+      "tableNumber": "12",
+      "method": "UPI",
+      "subtotal": 1449,
+      "taxGst": 72.46,
+      "total": 1521.46,
+      "timestamp": "2026-06-30T12:29:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2005",
+      "orderId": "ord-1005",
+      "tableNumber": "04",
+      "method": "Card",
+      "subtotal": 1048,
+      "taxGst": 52.4,
+      "total": 1100.4,
+      "timestamp": "2026-06-30T20:00:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2004",
+      "orderId": "ord-1004",
+      "tableNumber": "12",
+      "method": "Cash",
+      "subtotal": 828,
+      "taxGst": 41.4,
+      "total": 869.4,
+      "timestamp": "2026-07-01T14:02:20.685Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pay-2003",
+      "orderId": "ord-1003",
+      "tableNumber": "03",
+      "method": "Card",
+      "subtotal": 649,
+      "taxGst": 32.46,
+      "total": 681.46,
+      "timestamp": "2026-07-01T17:50:20.685Z",
+      "restaurantId": "rest-1"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1nsb4h094",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-4q71r3 status from Preparing to Ready.",
+      "timestamp": "2026-07-02T13:08:49.421Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5jh777ut3",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-4q71r3 status from Placed to Preparing.",
+      "timestamp": "2026-07-02T13:08:35.967Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ir1v97mly",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-3cmhgr status from Ready to Served.",
+      "timestamp": "2026-07-02T13:08:15.408Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-pilpn2igi",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T13:08:01.113Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-dt3evglwx",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-3cmhgr status from Preparing to Ready.",
+      "timestamp": "2026-07-02T13:07:35.078Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-15vwwlvf5",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-3cmhgr status from Placed to Preparing.",
+      "timestamp": "2026-07-02T13:07:31.076Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4ub3jpvaf",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T13:07:24.105Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-n95r7cnmr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-02T12:30:06.897Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-j28wtrq47",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Stock adjustments updated for ingredient: Aged Prime Smoked Cuts",
+      "timestamp": "2026-07-02T12:29:21.028Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ndhkyefeg",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-5jw4qa on Table 03 completed via UPI. Paid Amount: ₹879.9",
+      "timestamp": "2026-07-02T12:27:33.618Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-q2p4z9ihe",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-5jw4qa status from Ready to Served.",
+      "timestamp": "2026-07-02T12:27:19.382Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-qj5pdql3t",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-5jw4qa status from Preparing to Ready.",
+      "timestamp": "2026-07-02T12:27:14.850Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-aosdqgk4o",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-5jw4qa status from Placed to Preparing.",
+      "timestamp": "2026-07-02T12:27:06.723Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-26iragp3t",
+      "userId": "u-5",
+      "userName": "vicky",
+      "userRole": "Customer",
+      "action": "Digital menu order placed successfully for Table 03. Total: ₹879.9",
+      "timestamp": "2026-07-02T12:26:59.886Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ilti7d30m",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Updated menu item configurations: Classic Sourdough Pizza",
+      "timestamp": "2026-07-02T12:18:39.640Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-pz2j9uysk",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-mqxrpy on Table 03 completed via Card. Paid Amount: ₹2,835",
+      "timestamp": "2026-07-02T12:06:01.291Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-gbhdqpn9f",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-mqxrpy status from Ready to Served.",
+      "timestamp": "2026-07-02T12:05:48.934Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-jjki4ix8n",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-mqxrpy status from Preparing to Ready.",
+      "timestamp": "2026-07-02T12:05:45.579Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-zjznv6sho",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-mqxrpy status from Placed to Preparing.",
+      "timestamp": "2026-07-02T12:05:42.324Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1n6v3ghtt",
+      "userId": "u-5",
+      "userName": "vicky",
+      "userRole": "Customer",
+      "action": "Digital menu order placed successfully for Table 03. Total: ₹2,835",
+      "timestamp": "2026-07-02T12:05:31.437Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-o8jinchvb",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T12:01:16.555Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ej6t3o2w2",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-zzaoys on Table 13 completed via Card. Paid Amount: ₹198.46",
+      "timestamp": "2026-07-02T11:42:14.210Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-uv8bb7o5e",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-jwzacb status from Ready to Served.",
+      "timestamp": "2026-07-02T11:42:05.800Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1ek46jf3l",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-jwzacb status from Preparing to Ready.",
+      "timestamp": "2026-07-02T11:42:03.196Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5ahfokmer",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-jwzacb status from Placed to Preparing.",
+      "timestamp": "2026-07-02T11:42:00.775Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-a5jh4m7e9",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-b07lxf on Table 04 completed via Cash. Paid Amount: ₹1,352.4",
+      "timestamp": "2026-07-02T11:41:52.017Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-c72dmqi9t",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-b07lxf status from Ready to Served.",
+      "timestamp": "2026-07-02T11:41:34.671Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-38f18d01m",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-b07lxf status from Preparing to Ready.",
+      "timestamp": "2026-07-02T11:41:27.376Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-fhi43x2e9",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-b07lxf status from Placed to Preparing.",
+      "timestamp": "2026-07-02T11:41:21.211Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-7ohgifc6l",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-zzaoys status from Ready to Served.",
+      "timestamp": "2026-07-02T11:41:12.215Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-o9aeu1z0p",
+      "userId": "u-5",
+      "userName": "vicky",
+      "userRole": "Customer",
+      "action": "Digital menu order placed successfully for Table 04. Total: ₹1,352.4",
+      "timestamp": "2026-07-02T11:40:57.260Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-57zvjbjwf",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Stock adjustments updated for ingredient: basmati rice",
+      "timestamp": "2026-07-02T11:09:03.591Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-y7lf7bdil",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Registered new raw kitchen stock catalog: basmati rice",
+      "timestamp": "2026-07-02T11:08:44.833Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-h2ue6q2em",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-zzaoys status from Preparing to Ready.",
+      "timestamp": "2026-07-02T11:03:47.330Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-6uo5e6trg",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-zzaoys status from Placed to Preparing.",
+      "timestamp": "2026-07-02T11:03:05.529Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-15391xmec",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T11:01:04.954Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-vlbhqsa4w",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Deactivated/Removed employee account [aisiri].",
+      "timestamp": "2026-07-02T11:00:37.919Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-5jy8aadot",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T11:00:32.081Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-lndmm0242",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-02T11:00:17.782Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-85z4o304f",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Deactivated/Removed employee account [vasuda].",
+      "timestamp": "2026-07-02T11:00:13.978Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-gy2qocx5u",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T11:00:04.779Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-gav24lw5p",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-02T10:59:57.047Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-ahl18ff1v",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T10:59:23.393Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-i6c3s07zf",
+      "userId": "u-1782989914964",
+      "userName": "vasuda",
+      "userRole": "Cashier",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-02T10:59:05.136Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1f4fsq71y",
+      "userId": "u-1782989914964",
+      "userName": "vasuda",
+      "userRole": "Cashier",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T10:58:49.116Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-asrcrnfnt",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-02T10:58:41.035Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-dl50d82w5",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Registered new employee account [vasuda] with role [Cashier] and custom dashboard permissions.",
+      "timestamp": "2026-07-02T10:58:35.268Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-n79pnwdnx",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-zprn8y on Table 05 completed via Card. Paid Amount: ₹840",
+      "timestamp": "2026-07-02T10:57:44.828Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4lat61gdf",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-xz6cl3 on Table 04 completed via Cash. Paid Amount: ₹472.5",
+      "timestamp": "2026-07-02T10:57:14.375Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5cc4berk1",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-xz6cl3 status from Ready to Served.",
+      "timestamp": "2026-07-02T10:56:39.426Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-p4w81e983",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-xz6cl3 status from Preparing to Ready.",
+      "timestamp": "2026-07-02T10:56:33.201Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-afhf0ucel",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-xz6cl3 status from Placed to Preparing.",
+      "timestamp": "2026-07-02T10:56:21.525Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ctj4stlbe",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T10:51:27.724Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-a7kvwd6cw",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-02T10:41:19.113Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1g9qffpn6",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-02T10:39:47.138Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-k9xgqufuj",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-02T10:32:37.305Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-xbjs00ohz",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T20:45:21.310Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-g5x4nohcj",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T20:35:43.560Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-h20c5ndbe",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T20:16:08.771Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-o8ciudlkj",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T20:15:14.947Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-rx18da2l0",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T20:15:01.818Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-mffnvddua",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T20:14:47.083Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-pd3zu5vsi",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T20:13:54.563Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-mbpxpvz75",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T20:04:41.339Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-d5wl8d6fg",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T19:45:47.350Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-a8dlkmecq",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:13:52.915Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-vu6zabvyi",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 05",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹840.",
+      "timestamp": "2026-07-01T19:13:42.914Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-tmqinlkja",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:13:32.913Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-0wnka27qi",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:13:22.912Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-tazx9wkg8",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 01",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:13:12.912Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-fps37rcbq",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:13:02.911Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-vurqtzjfh",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 05",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:12:52.911Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-z4n75spxr",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 14",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:12:42.910Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-z6yzi7e6u",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 09",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹565.96.",
+      "timestamp": "2026-07-01T19:12:32.909Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-bgei8t3oj",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 06",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:12:22.909Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-cnr82xygd",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 01",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:12:12.908Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-iq8lib8c9",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:12:02.906Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ue38h0lym",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 01",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:11:52.906Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-rmvjnky5s",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 03",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:11:42.904Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5ssdxiail",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:11:32.903Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-s5dbzz8et",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:11:22.903Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-59czisj14",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹681.46.",
+      "timestamp": "2026-07-01T19:11:12.902Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-xcesy8rye",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:11:02.902Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-596dur4ve",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:10:52.900Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5xowgv7xj",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹786.46.",
+      "timestamp": "2026-07-01T19:10:42.900Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-c5nwe7r6d",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 05",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:10:32.899Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-8g32nh3if",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹840.",
+      "timestamp": "2026-07-01T19:10:22.898Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-k2aa1q9qt",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:10:12.898Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-78nwd89bw",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:10:02.897Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-dp62zr143",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 15",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹681.46.",
+      "timestamp": "2026-07-01T19:09:52.896Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-m7lqh449p",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:09:42.895Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ti91nkq2l",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:09:32.894Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-p8o4f5m4c",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:09:22.892Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5mzmrknvf",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹681.46.",
+      "timestamp": "2026-07-01T19:09:12.892Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-6d437ogq2",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:09:02.891Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-v7h0akcnd",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 12",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹681.46.",
+      "timestamp": "2026-07-01T19:08:52.890Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-unimel0y0",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:08:42.889Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-rovmrsn04",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 05",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:08:32.888Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-pgzttguw5",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 10",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:08:22.887Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-vl0fkg2dr",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹786.46.",
+      "timestamp": "2026-07-01T19:08:12.886Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-dpnwvx8yj",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 12",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:08:02.885Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-k8dbhjsd2",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹565.96.",
+      "timestamp": "2026-07-01T19:07:52.883Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-l5xh3w8zg",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:07:42.882Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-x2vrscla5",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 10",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:07:32.881Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-zw6xmzi8x",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:07:22.880Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-fdicf5bti",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹840.",
+      "timestamp": "2026-07-01T19:07:12.880Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-0eip0q23s",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:07:02.878Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-s2n51ky4r",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 14",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:06:52.878Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-d3g75ko5m",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 14",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹512.4.",
+      "timestamp": "2026-07-01T19:06:42.876Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-19b7rfamc",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 09",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹786.46.",
+      "timestamp": "2026-07-01T19:06:32.875Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-3k31w4vr3",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:06:22.874Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-7hezb9b7f",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹512.4.",
+      "timestamp": "2026-07-01T19:06:12.874Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-othdeedk1",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:06:02.873Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-j04n1pm4c",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 06",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:05:52.872Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-t6y6cwock",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 05",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹565.96.",
+      "timestamp": "2026-07-01T19:05:42.871Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ncio61rvh",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 14",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:05:32.871Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-abkog43hg",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:05:22.870Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-k6ml6fj4m",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 09",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:05:12.869Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-zx5cy6of4",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 09",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:05:02.868Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-bsx0i8vds",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:04:52.867Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-uxmt48tno",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:04:42.866Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-g8fav354d",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹565.96.",
+      "timestamp": "2026-07-01T19:04:32.865Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-n467hrrmy",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:04:22.864Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-2p7nvf73p",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 07",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹512.4.",
+      "timestamp": "2026-07-01T19:04:12.863Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-nvxad1k7t",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:04:02.863Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-pkns06xly",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:03:52.863Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-s7twl05s6",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 12",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:03:42.862Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-6xenvsral",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 03",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:03:32.861Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-q2zyyw56c",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 06",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹786.46.",
+      "timestamp": "2026-07-01T19:03:22.860Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4xiku3whp",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹840.",
+      "timestamp": "2026-07-01T19:03:12.859Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ubl1w2fb8",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:03:02.859Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-f2roxns0a",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹786.46.",
+      "timestamp": "2026-07-01T19:02:52.859Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5o5gjvs19",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 01",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:02:42.857Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-0q7dot4bq",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 11",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:02:32.857Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5z008r2h6",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 12",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:02:22.856Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-hr5th32sb",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 07",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:02:12.855Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-a4djpy1lc",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 12",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:02:02.854Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4yc9kbby0",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 07",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹840.",
+      "timestamp": "2026-07-01T19:01:52.854Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-qt9qqxgpb",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 08",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:01:42.854Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-3jghyol03",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 03",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:01:32.853Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-6a13d95pp",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T19:01:22.852Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-6w921dhcu",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T19:01:12.851Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-37boqfnnd",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 07",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:01:02.850Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4eo8gojk9",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 05",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹840.",
+      "timestamp": "2026-07-01T19:00:52.849Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-i0uufnpkq",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 01",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹512.4.",
+      "timestamp": "2026-07-01T19:00:42.848Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ycu9453gh",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 14",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:00:32.848Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-83z2v2r44",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-6lrdv7 on Table 13 completed via Card. Paid Amount: ₹472.5",
+      "timestamp": "2026-07-01T19:00:29.239Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-8jmex6dix",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 02",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹313.96.",
+      "timestamp": "2026-07-01T19:00:22.848Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-xw89mgf16",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-18wo19 on Table 07 completed via Card. Paid Amount: ₹565.96",
+      "timestamp": "2026-07-01T19:00:21.395Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-jtg7bd9zo",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-1001 on Table 12 completed via UPI. Paid Amount: ₹1,312.5",
+      "timestamp": "2026-07-01T19:00:15.729Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-lf7gkyf8d",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹472.5.",
+      "timestamp": "2026-07-01T19:00:12.846Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-6p5l47ih2",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Invoiced order ord-qr-mhde2d on Table 12 completed via UPI. Paid Amount: ₹681.46",
+      "timestamp": "2026-07-01T19:00:09.232Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-os2wjyurs",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 14",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T19:00:02.845Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-x5swb8x9u",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-mhde2d status from Ready to Served.",
+      "timestamp": "2026-07-01T18:59:59.307Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ykh2dcml6",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-mhde2d status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:59:58.875Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-dtrfqtr8f",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-mhde2d status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:59:58.348Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-wlwkdn491",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-420ere status from Ready to Served.",
+      "timestamp": "2026-07-01T18:59:53.241Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-9zkaepr2q",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 12",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹681.46.",
+      "timestamp": "2026-07-01T18:59:52.844Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-tx12z31pr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-420ere status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:59:52.712Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4zvd45ov0",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-420ere status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:59:52.305Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-sdxfsfhxe",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 13",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹367.5.",
+      "timestamp": "2026-07-01T18:59:42.844Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-u2y6u2sh4",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Initiated customer automatic QR order simulator stream.",
+      "timestamp": "2026-07-01T18:59:32.843Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-uyos333oj",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-1001 status from Ready to Served.",
+      "timestamp": "2026-07-01T18:58:34.287Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-94imnorse",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-we8mmp status from Ready to Served.",
+      "timestamp": "2026-07-01T18:58:32.434Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-239il8zip",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-cpq17w status from Ready to Served.",
+      "timestamp": "2026-07-01T18:58:31.796Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1nk2r2lyv",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-3vcya1 status from Ready to Served.",
+      "timestamp": "2026-07-01T18:58:30.457Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-uo3snxo0v",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-1002 status from Ready to Served.",
+      "timestamp": "2026-07-01T18:58:29.366Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-nq4cofvgc",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-18wo19 status from Ready to Served.",
+      "timestamp": "2026-07-01T18:58:28.350Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-mvq7ljdl2",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-18wo19 status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:58:27.534Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-w3m409w84",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-1001 status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:58:26.570Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-xjr4qt5h5",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-1002 status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:58:25.912Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-3v99xo6z5",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-3vcya1 status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:58:24.818Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-cog5qted4",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-cpq17w status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:58:24.015Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-nb5lin03f",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-we8mmp status from Preparing to Ready.",
+      "timestamp": "2026-07-01T18:58:23.274Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ap69nf2z5",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-we8mmp status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:58:22.300Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ev8ma9jut",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-cpq17w status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:58:21.240Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-0cw2yerhr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-3vcya1 status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:58:20.382Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-we73kfrxr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-1002 status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:58:18.978Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-f2tjoq09d",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-1001 status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:58:18.251Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-15iys4uat",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Modified Order ord-qr-18wo19 status from Placed to Preparing.",
+      "timestamp": "2026-07-01T18:58:17.355Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-9sz5nvm7j",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Paused customer automatic QR order simulator stream.",
+      "timestamp": "2026-07-01T18:58:00.569Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5zlb4jwm9",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 04",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹512.4.",
+      "timestamp": "2026-07-01T18:57:52.270Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-y5oqbyefa",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 15",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹198.46.",
+      "timestamp": "2026-07-01T18:57:42.269Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-9zabwydeq",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 15",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹670.96.",
+      "timestamp": "2026-07-01T18:57:32.267Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-8ieu5ma2v",
+      "userId": "u-5",
+      "userName": "QR Simulator Table 07",
+      "userRole": "Customer",
+      "action": "Placed a new digital order via QR Code for ₹565.96.",
+      "timestamp": "2026-07-01T18:57:22.282Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-tpg3zmtoi",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Initiated customer automatic QR order simulator stream.",
+      "timestamp": "2026-07-01T18:57:12.265Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-lpxq0dtqr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T18:52:00.538Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-sxxniymao",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T18:46:55.949Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ryt3sw4ly",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Updated employee account information and permissions for [ravi].",
+      "timestamp": "2026-07-01T18:25:05.481Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-wotgch5y8",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T18:23:43.789Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-4q8dsn8m6",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T17:58:02.626Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-73jh6tkpr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T17:55:52.526Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-u41xzcqli",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T17:53:03.858Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-jpmpkgszr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T17:52:41.080Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-11jgshz5u",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T17:37:23.268Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1u7oi6anv",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Added a new restaurant table seat layout: Table 5",
+      "timestamp": "2026-07-01T17:36:20.713Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-lzkqq9mmc",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Updated employee account information and permissions for [ravi].",
+      "timestamp": "2026-07-01T17:34:46.825Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1c36l7yu6",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T17:34:15.346Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ogrtzy758",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T17:34:09.143Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-0fqlnxkkp",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T17:33:06.280Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-co6ts1ob7",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T17:32:50.838Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-lafjp3ytt",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T17:31:59.666Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-hbuwdaifz",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T17:12:36.176Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-2uz2njmkj",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T17:12:25.551Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-ge5hgp27q",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T17:09:39.141Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-aw0omi2n5",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T16:59:59.924Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-oredwcg0i",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:48:06.081Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-66upbw64u",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T16:46:47.025Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-rkmee616c",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:45:53.906Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-ua3h2uie9",
+      "userId": "u-1782924272622",
+      "userName": "aisiri",
+      "userRole": "Admin",
+      "action": "Onboarded and provisioned new SaaS restaurant tenant [vigsandvas].",
+      "timestamp": "2026-07-01T16:44:32.623Z",
+      "restaurantId": "rest-1782924272520"
+    },
+    {
+      "id": "log-q40i5zz6b",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:43:40.337Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-65pyc6ful",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Stock adjustments updated for ingredient: Aged Prime Smoked Cuts",
+      "timestamp": "2026-07-01T16:37:42.214Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-f3ofkmlrf",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T16:35:10.439Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-iprz6xx07",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:34:50.034Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-r1bpcyzjf",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T16:17:42.651Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-1c7mrhvfz",
+      "userId": "u-1782922623063",
+      "userName": "ravi",
+      "userRole": "Chef",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:17:34.342Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-k11wyeaci",
+      "userId": "u-1782922623063",
+      "userName": "ravi",
+      "userRole": "Chef",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T16:17:14.500Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-neh1n28qx",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:17:08.284Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-founocvww",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Registered new employee account [ravi] with role [Chef] and custom dashboard permissions.",
+      "timestamp": "2026-07-01T16:17:03.166Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-fllc87pqf",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T16:15:19.733Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-54xtligq9",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T16:15:00.295Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-3u1sibooo",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T15:50:09.589Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-yfzvhvfie",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T15:37:14.760Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-8pczjcpop",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T15:37:03.585Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-i8j4zbu2c",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T15:34:32.576Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-a89y0r3hr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T15:17:23.195Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-p1onb0o0f",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T15:16:27.059Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-52cjjkaer",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System successfully synchronized with multi-container production PostgreSQL database.",
+      "timestamp": "2026-07-01T15:15:32.736Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-ph5g9ilig",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System initialized with local sandbox fallback database.",
+      "timestamp": "2026-07-01T15:15:20.686Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-5785owrk8",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Log in successful. Authenticated via JWT. Created Session.",
+      "timestamp": "2026-07-01T15:09:04.714Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-9l7suzc7u",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Logged out safely.",
+      "timestamp": "2026-07-01T15:05:45.163Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-b4po60fbo",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System initialized with local sandbox fallback database.",
+      "timestamp": "2026-07-01T15:05:43.295Z",
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "log-doota899z",
+      "userId": "u-1782918112030",
+      "userName": "vicky",
+      "userRole": "Admin",
+      "action": "Onboarded and provisioned new SaaS restaurant tenant [glens].",
+      "timestamp": "2026-07-01T15:01:52.030Z",
+      "restaurantId": "rest-1782918111901"
+    },
+    {
+      "id": "log-zpbencewr",
+      "userId": "u-1",
+      "userName": "admin",
+      "userRole": "Admin",
+      "action": "System initialized with local sandbox fallback database.",
+      "timestamp": "2026-07-01T14:52:51.771Z",
+      "restaurantId": "rest-1"
+    }
+  ],
+  "predictionHistory": [
+    {
+      "id": "pred-hist-1014",
+      "date": "2026-06-17",
+      "predictedSales": {
+        "item-1": 14,
+        "item-2": 14,
+        "item-3": 13,
+        "item-4": 11
+      },
+      "actualSales": {
+        "item-1": 15,
+        "item-2": 16,
+        "item-3": 12,
+        "item-4": 12
+      },
+      "accuracyPct": 94.2,
+      "foodSavedKg": 23.6,
+      "revenueImpact": 4248,
+      "rmse": 2.02,
+      "mae": 0.92,
+      "confidenceScore": 89.1,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1013",
+      "date": "2026-06-18",
+      "predictedSales": {
+        "item-1": 10,
+        "item-2": 13,
+        "item-3": 12,
+        "item-4": 11
+      },
+      "actualSales": {
+        "item-1": 10,
+        "item-2": 14,
+        "item-3": 13,
+        "item-4": 12
+      },
+      "accuracyPct": 93.5,
+      "foodSavedKg": 23.4,
+      "revenueImpact": 4212,
+      "rmse": 1.43,
+      "mae": 0.87,
+      "confidenceScore": 98.4,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1012",
+      "date": "2026-06-19",
+      "predictedSales": {
+        "item-1": 19,
+        "item-2": 14,
+        "item-3": 16,
+        "item-4": 17
+      },
+      "actualSales": {
+        "item-1": 22,
+        "item-2": 15,
+        "item-3": 15,
+        "item-4": 15
+      },
+      "accuracyPct": 98.5,
+      "foodSavedKg": 24.6,
+      "revenueImpact": 4428,
+      "rmse": 1.52,
+      "mae": 1.31,
+      "confidenceScore": 96.3,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1011",
+      "date": "2026-06-20",
+      "predictedSales": {
+        "item-1": 14,
+        "item-2": 13,
+        "item-3": 12,
+        "item-4": 12
+      },
+      "actualSales": {
+        "item-1": 16,
+        "item-2": 12,
+        "item-3": 13,
+        "item-4": 13
+      },
+      "accuracyPct": 94.1,
+      "foodSavedKg": 23.5,
+      "revenueImpact": 4230,
+      "rmse": 1.39,
+      "mae": 1.27,
+      "confidenceScore": 96.8,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1010",
+      "date": "2026-06-21",
+      "predictedSales": {
+        "item-1": 12,
+        "item-2": 13,
+        "item-3": 10,
+        "item-4": 10
+      },
+      "actualSales": {
+        "item-1": 11,
+        "item-2": 11,
+        "item-3": 10,
+        "item-4": 11
+      },
+      "accuracyPct": 95.6,
+      "foodSavedKg": 23.9,
+      "revenueImpact": 4302,
+      "rmse": 1.6,
+      "mae": 1.44,
+      "confidenceScore": 90.7,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1009",
+      "date": "2026-06-22",
+      "predictedSales": {
+        "item-1": 15,
+        "item-2": 18,
+        "item-3": 19,
+        "item-4": 15
+      },
+      "actualSales": {
+        "item-1": 16,
+        "item-2": 20,
+        "item-3": 19,
+        "item-4": 13
+      },
+      "accuracyPct": 98.5,
+      "foodSavedKg": 24.6,
+      "revenueImpact": 4428,
+      "rmse": 1.46,
+      "mae": 0.85,
+      "confidenceScore": 91.2,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1008",
+      "date": "2026-06-23",
+      "predictedSales": {
+        "item-1": 12,
+        "item-2": 10,
+        "item-3": 12,
+        "item-4": 12
+      },
+      "actualSales": {
+        "item-1": 11,
+        "item-2": 10,
+        "item-3": 13,
+        "item-4": 12
+      },
+      "accuracyPct": 100,
+      "foodSavedKg": 25,
+      "revenueImpact": 4500,
+      "rmse": 1.52,
+      "mae": 0.9,
+      "confidenceScore": 94.5,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1007",
+      "date": "2026-06-24",
+      "predictedSales": {
+        "item-1": 13,
+        "item-2": 11,
+        "item-3": 14,
+        "item-4": 13
+      },
+      "actualSales": {
+        "item-1": 14,
+        "item-2": 11,
+        "item-3": 14,
+        "item-4": 13
+      },
+      "accuracyPct": 98,
+      "foodSavedKg": 24.5,
+      "revenueImpact": 4410,
+      "rmse": 1.2,
+      "mae": 0.98,
+      "confidenceScore": 91.7,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1006",
+      "date": "2026-06-25",
+      "predictedSales": {
+        "item-1": 13,
+        "item-2": 16,
+        "item-3": 15,
+        "item-4": 17
+      },
+      "actualSales": {
+        "item-1": 15,
+        "item-2": 18,
+        "item-3": 17,
+        "item-4": 15
+      },
+      "accuracyPct": 93.4,
+      "foodSavedKg": 23.4,
+      "revenueImpact": 4212,
+      "rmse": 2.06,
+      "mae": 1.2,
+      "confidenceScore": 95.7,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1005",
+      "date": "2026-06-26",
+      "predictedSales": {
+        "item-1": 11,
+        "item-2": 14,
+        "item-3": 12,
+        "item-4": 13
+      },
+      "actualSales": {
+        "item-1": 10,
+        "item-2": 14,
+        "item-3": 11,
+        "item-4": 15
+      },
+      "accuracyPct": 100,
+      "foodSavedKg": 25,
+      "revenueImpact": 4500,
+      "rmse": 1.68,
+      "mae": 1.32,
+      "confidenceScore": 95.4,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1004",
+      "date": "2026-06-27",
+      "predictedSales": {
+        "item-1": 13,
+        "item-2": 13,
+        "item-3": 10,
+        "item-4": 10
+      },
+      "actualSales": {
+        "item-1": 13,
+        "item-2": 15,
+        "item-3": 9,
+        "item-4": 9
+      },
+      "accuracyPct": 100,
+      "foodSavedKg": 25,
+      "revenueImpact": 4500,
+      "rmse": 1.21,
+      "mae": 1.47,
+      "confidenceScore": 91.9,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1003",
+      "date": "2026-06-28",
+      "predictedSales": {
+        "item-1": 14,
+        "item-2": 16,
+        "item-3": 12,
+        "item-4": 15
+      },
+      "actualSales": {
+        "item-1": 12,
+        "item-2": 18,
+        "item-3": 14,
+        "item-4": 15
+      },
+      "accuracyPct": 96.5,
+      "foodSavedKg": 24.1,
+      "revenueImpact": 4338,
+      "rmse": 1.83,
+      "mae": 0.89,
+      "confidenceScore": 94.5,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1002",
+      "date": "2026-06-29",
+      "predictedSales": {
+        "item-1": 11,
+        "item-2": 12,
+        "item-3": 10,
+        "item-4": 11
+      },
+      "actualSales": {
+        "item-1": 10,
+        "item-2": 11,
+        "item-3": 9,
+        "item-4": 10
+      },
+      "accuracyPct": 90.9,
+      "foodSavedKg": 22.7,
+      "revenueImpact": 4086,
+      "rmse": 1.99,
+      "mae": 1.2,
+      "confidenceScore": 88.7,
+      "restaurantId": "rest-1"
+    },
+    {
+      "id": "pred-hist-1001",
+      "date": "2026-06-30",
+      "predictedSales": {
+        "item-1": 13,
+        "item-2": 12,
+        "item-3": 11,
+        "item-4": 10
+      },
+      "actualSales": {
+        "item-1": 13,
+        "item-2": 14,
+        "item-3": 11,
+        "item-4": 10
+      },
+      "accuracyPct": 95.7,
+      "foodSavedKg": 23.9,
+      "revenueImpact": 4302,
+      "rmse": 1.83,
+      "mae": 1.04,
+      "confidenceScore": 97.1,
+      "restaurantId": "rest-1"
+    }
+  ],
+  "predictionAccuracy": [
+    {
+      "modelAccuracy": 94.2,
+      "rmse": 1.42,
+      "mae": 0.95,
+      "confidenceScore": 92.5,
+      "trainingDatasetSize": 840,
+      "lastTrainingDate": "2026-06-29",
+      "predictionSuccessRate": 96.8
+    }
+  ],
+  "feedback": [],
+  "tables": [
+    {
+      "id": "tbl-1782927380712",
+      "tableNumber": "5",
+      "seats": 4,
+      "status": "Available",
+      "restaurantId": "rest-1"
+    }
+  ]
+}

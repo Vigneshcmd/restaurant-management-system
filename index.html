@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Management System</title>
+    <script>
+      // Gracefully catch and suppress Vite HMR WebSocket connection issues in sandboxed environment
+      window.addEventListener('unhandledrejection', (event) => {
+        if (event.reason && (
+          (event.reason.message && (
+            event.reason.message.toLowerCase().includes('websocket') ||
+            event.reason.message.toLowerCase().includes('vite')
+          )) ||
+          String(event.reason).toLowerCase().includes('websocket') ||
+          String(event.reason).toLowerCase().includes('vite')
+        )) {
+          event.preventDefault();
+        }
+      });
+      const originalConsoleError = console.error;
+      console.error = function(...args) {
+        if (args[0] && typeof args[0] === 'string' && (
+          args[0].toLowerCase().includes('[vite] failed to connect') ||
+          args[0].toLowerCase().includes('websocket connection to') ||
+          args[0].toLowerCase().includes('websocket closed without opened')
+        )) {
+          return;
+        }
+        originalConsoleError.apply(console, args);
+      };
+      const originalConsoleWarn = console.warn;
+      console.warn = function(...args) {
+        if (args[0] && typeof args[0] === 'string' && (
+          args[0].toLowerCase().includes('[vite] failed to connect') ||
+          args[0].toLowerCase().includes('websocket')
+        )) {
+          return;
+        }
+        originalConsoleWarn.apply(console, args);
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

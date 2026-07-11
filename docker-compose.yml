@@ -1,0 +1,94 @@
+# AI-Powered Kitchen & Analytics SaaS — Docker Compose Orchestration Config
+# Location: /docker-compose.yml
+
+version: '3.8'
+
+services:
+  # 1. PRIMARY NODE + EXPRESS + VITE FULL-STACK APP
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: grillai_backend_app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATABASE_URL=postgresql://grillai_admin:grill_secure_pass_9021@postgres_db:5432/grillai_db
+      - REDIS_URL=redis://redis_cache:6379
+      - FASTAPI_SERVICE_URL=http://ai_prediction_model:5000
+      - JWT_SECRET=jwt_production_access_key_vector_33891
+      - JWT_REFRESH_SECRET=jwt_production_refresh_key_vector_88494
+      - GEMINI_API_KEY=${GEMINI_API_KEY} # Seamlessly proxies local keys
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      - AWS_S3_BUCKET=${AWS_S3_BUCKET}
+    depends_on:
+      - postgres_db
+      - redis_cache
+      - ai_prediction_model
+    restart: always
+    networks:
+      - grillai_saas_network
+
+  # 2. PYTHON FASTAPI + XGBOOST FORECASTING MICROSERVICE
+  ai_prediction_model:
+    build:
+      context: .
+      dockerfile: Dockerfile.ai
+    container_name: grillai_ai_model
+    ports:
+      - "5000:5000"
+    volumes:
+      - ai_model_data:/app/ai_service
+    restart: always
+    networks:
+      - grillai_saas_network
+
+  # 3. PRODUCTION CACHE STACK (REDIS)
+  redis_cache:
+    image: redis:7-alpine
+    container_name: grillai_redis_cache
+    ports:
+      - "6379:6379"
+    command: redis-server --save 60 1 --loglevel warning
+    volumes:
+      - redis_store:/data
+    restart: always
+    networks:
+      - grillai_saas_network
+
+  # 4. PRIMARY SYSTEM DATASTORE (POSTGRESQL)
+  postgres_db:
+    image: postgres:15-alpine
+    container_name: grillai_postgres_db
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=grillai_admin
+      - POSTGRES_PASSWORD=grill_secure_pass_9021
+      - POSTGRES_DB=grillai_db
+    volumes:
+      - postgres_storage:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql # Seed automatically on build
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U grillai_admin -d grillai_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: always
+    networks:
+      - grillai_saas_network
+
+networks:
+  grillai_saas_network:
+    driver: bridge
+
+volumes:
+  postgres_storage:
+    driver: local
+  redis_store:
+    driver: local
+  ai_model_data:
+    driver: local

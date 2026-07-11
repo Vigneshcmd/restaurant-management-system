@@ -1,0 +1,10 @@
+{
+  "name": "AI-Powered Restaurant Management System",
+  "description": "Enterprise-grade restaurant management system with dynamic QR ordering, real-time order tracking, kitchen workflow dashboards, and AI-powered food daily demand forecasting and waste prevention.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

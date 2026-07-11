@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+.git
+.github
+npm-debug.log
+Dockerfile
+Dockerfile.backend
+Dockerfile.ai
+docker-compose.yml
+.env
+.env.production
+.env.development
+.env.local

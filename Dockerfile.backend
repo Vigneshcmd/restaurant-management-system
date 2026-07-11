@@ -1,0 +1,26 @@
+# AI-Powered Kitchen & Analytics SaaS — Node Backend Dockerfile
+# Location: /Dockerfile.backend
+
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Copy dependency manifests
+COPY package*.json ./
+
+# Install absolute system production dependencies
+RUN npm ci
+
+# Copy full application context files
+COPY . .
+
+# Compile TypeScript production builds
+RUN npm run build
+
+# Expose port (Internal reverse proxy targets 3000)
+EXPOSE 3000
+
+ENV NODE_ENV=production
+
+# Execute compiled CommonJS Node.js server
+CMD ["npm", "start"]
